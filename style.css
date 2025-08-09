@@ -1,0 +1,83 @@
+body{
+    background-color: rgb(235, 232, 232);
+    font-family: sans-serif,'Montserrat','Lato','Raleway','Roboto';
+}
+header{
+    background: linear-gradient(135deg,#121212,#1278a8);
+    text-align: center;
+    font-family: 'Montserrat',sans-serif;
+    color: aliceblue;
+    padding-bottom: 8px;
+}
+header img{
+    width: 16rem;
+    height: 16rem;
+    margin-top: 8px;
+}
+.donne{
+    border-radius: 8px;
+    background-color: white;
+    margin:  0 auto;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding: 16px;
+}
+.sect{
+    border-bottom: 2px solid;
+}
+footer{
+    background: linear-gradient(135deg,#1a120b 0%, #000 100%);
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+}
+a{
+    color: #dacccc;
+    text-decoration: none;
+    transform: color 0.3s ease;
+}
+a:hover{
+    color: #ff7f50;
+    text-decoration: underline;
+}
+.info{
+    margin: 0 auto;
+    flex-wrap: wrap; /*permet le retour à la ligne*/
+    gap: 20px; /*espacement uniforme*/
+}
+@media(max-width:425px){
+    header img{
+        width: 10rem;
+        height: 10rem;
+        margin-top: 8px;
+    }
+    footer{
+        display: block;
+        white-space: normal;
+        word-break: break-all;
+    }
+}
+@media(min-width:426px) and (max-width:768px){
+    header img{
+        width: 10rem;
+        height: 10rem;
+        margin-top: 8px;
+    }
+    footer{
+        display: block;
+        white-space: normal;
+        word-break: break-all;
+    }
+}
+@media(min-width:769px) and (max-width:1024px){
+    header img{
+        width: 10rem;
+        height: 10rem;
+        margin-top: 8px;
+    }
+    footer{
+        display: block;
+        white-space: normal;
+        word-break: break-all;
+    }
+}
